@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechForward Summit 2026 | Conference Registration</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a href="#home" class="brand">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-text">TechForward<em>Summit 2026</em></span>
+  </a>
+  <nav class="main-nav" aria-label="Primary">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#speakers">Speakers</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#registration">Registration</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <a href="#registration" class="btn btn-primary nav-cta">Register Now</a>
+</header>
+<main>
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">18–19 SEP 2026 · BENGALURU INTERNATIONAL CONVENTION CENTRE</p>
+      <h1>Where frontend engineering<br>meets what's next.</h1>
+      <p class="hero-sub">Two days of talks on frontend architecture, AI-assisted engineering and design systems, built for developers who ship production code.</p>
+      <div class="hero-actions">
+        <a href="#registration" class="btn btn-primary">Reserve Your Seat</a>
+        <a href="#schedule" class="btn btn-ghost">View Schedule</a>
+      </div>
+    </div>
+  </section>
+  <section id="speakers" class="speakers">
+    <h2>Speakers on Stage</h2>
+    <p class="section-sub">Four tracks, four people who live in the problems they're talking about.</p>
+    <div class="speaker-grid">
+      <article class="speaker-card">
+        <span class="track-tag track-main">Main Stage</span>
+        <h3>Aarav Mehta</h3>
+        <p class="role">Principal Engineer · Nova Cloud</p>
+        <p class="bio">Leads platform architecture for a 40M-user consumer app; opens the summit on where frontend engineering is headed next.</p>
+      </article>
+      <article class="speaker-card">
+        <span class="track-tag track-web">Web</span>
+        <h3>Neha Rao</h3>
+        <p class="role">Staff Frontend Engineer · Zeno Systems</p>
+        <p class="bio">Rebuilt a legacy monolith into a component-driven architecture serving 12 product teams without a full rewrite.</p>
+      </article>
+      <article class="speaker-card">
+        <span class="track-tag track-ai">AI</span>
+        <h3>Rohan Shah</h3>
+        <p class="role">AI Engineering Lead · Fable Labs</p>
+        <p class="bio">Ships AI-assisted developer tooling used inside three unicorn engineering orgs; talks practically, not theoretically.</p>
+      </article>
+      <article class="speaker-card">
+        <span class="track-tag track-design">Design</span>
+        <h3>Maya Singh</h3>
+        <p class="role">Design Systems Lead · Orbit</p>
+        <p class="bio">Built and maintains a design system adopted across 20+ internal products; bridges design intent and engineering reality.</p>
+      </article>
+    </div>
+  </section>
+  <section id="schedule" class="schedule">
+    <h2>Day One Schedule</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>TechForward Summit 2026 — Day 1 Session Timetable</caption>
+        <thead>
+          <tr>
+            <th scope="col">Time</th>
+            <th scope="col">Session</th>
+            <th scope="col">Speaker</th>
+            <th scope="col">Track</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">09:30 AM</th>
+            <td>Opening Keynote</td>
+            <td>Aarav Mehta</td>
+            <td><span class="track-tag track-main">Main Stage</span></td>
+          </tr>
+          <tr>
+            <th scope="row">11:00 AM</th>
+            <td>Frontend Architecture</td>
+            <td>Neha Rao</td>
+            <td><span class="track-tag track-web">Web</span></td>
+          </tr>
+          <tr>
+            <th scope="row">01:30 PM</th>
+            <td>AI for Developers</td>
+            <td>Rohan Shah</td>
+            <td><span class="track-tag track-ai">AI</span></td>
+          </tr>
+          <tr>
+            <th scope="row">03:00 PM</th>
+            <td>UI Engineering</td>
+            <td>Maya Singh</td>
+            <td><span class="track-tag track-design">Design</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section id="registration" class="registration">
+    <h2>Register for the Summit</h2>
+    <p class="section-sub">Fill in your details once — pricing and eligibility are calculated instantly below.</p>
+
+    <form id="registrationForm" novalidate>
+      <div class="form-grid">
+        <div class="field">
+          <label for="fullName">Full Name <span class="req">*</span></label>
+          <input type="text" id="fullName" name="fullName" required>
+        </div>
+        <div class="field">
+          <label for="email">Email <span class="req">*</span></label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone <span class="req">*</span></label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required>
+        </div>
+        <div class="field">
+          <label for="age">Age <span class="req">*</span></label>
+          <input type="number" id="age" name="age" min="16" max="99" required>
+        </div>
+        <div class="field">
+          <label for="company">Company</label>
+          <input type="text" id="company" name="company">
+        </div>
+        <div class="field">
+          <label for="jobRole">Job Role</label>
+          <input type="text" id="jobRole" name="jobRole" placeholder="e.g. Frontend Developer">
+        </div>
+        <div class="field">
+          <label for="ticketType">Ticket Type <span class="req">*</span></label>
+          <select id="ticketType" name="ticketType" required>
+            <option value="">Select a ticket</option>
+            <option value="Standard">Standard — ₹2,999</option>
+            <option value="Professional">Professional — ₹4,999</option>
+            <option value="Executive">Executive — ₹7,499</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="workshopChoice">Workshop Choice</label>
+          <select id="workshopChoice" name="workshopChoice">
+            <option value="None">No workshop</option>
+            <option value="Frontend Architecture Lab">Frontend Architecture Lab</option>
+            <option value="AI Tooling Hands-on">AI Tooling Hands-on</option>
+            <option value="Design Systems Workshop">Design Systems Workshop</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="attendanceMode">Attendance Mode <span class="req">*</span></label>
+          <select id="attendanceMode" name="attendanceMode" required>
+            <option value="In-Person">In-Person</option>
+            <option value="Virtual">Virtual</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="mealPreference">Meal Preference</label>
+          <select id="mealPreference" name="mealPreference">
+            <option value="Vegetarian">Vegetarian</option>
+            <option value="Non-Vegetarian">Non-Vegetarian</option>
+            <option value="Vegan">Vegan</option>
+          </select>
+        </div>
+
+        <div class="field field-full box-model-demo">
+          <label class="checkbox-label">
+            <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+            I agree to the terms and conditions <span class="req">*</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Register</button>
+        <button type="reset" class="btn btn-secondary" id="resetBtn">Reset</button>
+      </div>
+    </form>
+    <p id="formError" class="form-error" role="alert" hidden></p>
+    <div id="summaryCard" class="summary-card" hidden>
+      <h3>Registration Summary</h3>
+      <dl id="summaryList" class="summary-list"></dl>
+    </div>
+  </section>
+  <section id="tickets" class="tickets">
+    <h2>Ticket Options</h2>
+    <div class="ticket-grid">
+      <article class="ticket-card">
+        <h3>Standard</h3>
+        <p class="price">₹2,999</p>
+        <ul>
+          <li>Full conference access</li>
+          <li>Lunch &amp; refreshments</li>
+          <li>Digital session recordings</li>
+        </ul>
+      </article>
+      <article class="ticket-card ticket-recommended">
+        <span class="badge">Recommended</span>
+        <h3>Professional</h3>
+        <p class="price">₹4,999</p>
+        <ul>
+          <li>Everything in Standard</li>
+          <li>One workshop of choice</li>
+          <li>Speaker networking access</li>
+          <li>Early-bird discount eligible</li>
+        </ul>
+      </article>
+      <article class="ticket-card">
+        <h3>Executive</h3>
+        <p class="price">₹7,499</p>
+        <ul>
+          <li>Everything in Professional</li>
+          <li>Reserved front-row seating</li>
+          <li>1:1 speaker meet slot</li>
+          <li>Post-event report access</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+</main>
+<footer id="contact" class="site-footer">
+  <div class="footer-group">
+    <h4>TechForward Summit</h4>
+    <p>Bengaluru International Convention Centre</p>
+  </div>
+  <div class="footer-group">
+    <h4>Contact</h4>
+    <p>hello@techforwardsummit.dev</p>
+    <p>+91 9876543210</p>
+  </div>
+  <nav class="footer-nav" aria-label="Footer">
+    <a href="#home">Home</a>
+    <a href="#speakers">Speakers</a>
+    <a href="#registration">Registration</a>
+  </nav>
+  <p class="copyright">© 2026 TechForward Summit. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
